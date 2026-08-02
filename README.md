@@ -1,2 +1,5 @@
-# Portfolio-website
-My personal portfolio website showcasing my IT projects, software development skills, and professional journey
+
+# CCNA Network Labs
+This repository contains my Cisco Packet Tracer lab configurations, network topologies, and video demonstration screenshots.
+
+* **Tools Used:** Cisco Packet Tracer, Python Flask (for backend integration where applicable)
